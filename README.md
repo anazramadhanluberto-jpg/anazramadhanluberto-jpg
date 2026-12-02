@@ -11,7 +11,7 @@
 - 🔭 Saat ini saya sedang mengerjakan **projek Laravel & React**
 - 🌱 Saya sedang mempelajari **DevOps & Cloud Computing**
 - 💬 Tanyakan saya tentang **HTML, CSS, JavaScript, PHP**
-- 📫 Cara menghubungi saya: **email@domainanda.com**
+- 📫 Cara menghubungi saya: **anazramadhanluberto@gmail.com**
 
 <br>
 
